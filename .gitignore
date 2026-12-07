@@ -1,0 +1,12 @@
+.env.*
+!.env.example
+
+.vs/
+
+# Build output
+**/bin/
+**/obj/
+desktop.ini
+
+# τοπικές ρυθμίσεις με κωδικούς
+.env
